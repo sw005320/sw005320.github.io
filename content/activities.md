@@ -600,6 +600,8 @@ Transactions on Machine Learning Research (TMLR)
 
 ### External PhD Thesis Review/Committee
 
+Santiago Cuervo (University of Toulon)
+
 Ryan Whetten (University of Avignon)
 
 Pu Wang (KU Leuven)
