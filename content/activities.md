@@ -600,6 +600,8 @@ Transactions on Machine Learning Research (TMLR)
 
 ### External PhD Thesis Review/Committee
 
+Mohammad Zeineldeen (RWTH Aachen University)
+
 Santiago Cuervo (University of Toulon)
 
 Ryan Whetten (University of Avignon)
@@ -670,7 +672,7 @@ Facebook, USA (2021.9--2024)
 
 Hyundai, Korea (2021.7--2024)
 
-MIT Lincoln Laboratry, USA (2021.2--)
+MIT Lincoln Laboratory, USA (2021.2--)
 
 ASAPP, USA (2020.5--2024)
 
