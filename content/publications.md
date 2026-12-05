@@ -149,17 +149,17 @@ Atsushi Nakamura, **Shinji Watanabe**, Takaaki Hori, Erik McDermott, and Shigeru
 
 ## Journal (refereed)
 
-Jinchuan Tian, Bo-Hao Su, Siddhant Arora, Jiatong Shi, William Chen, Keita Goto, Takashi Maekaku, Yusuke Shinohara, Chao-Han Huck Yang, and **Shinji Watanabe**, "Opus-Chat: Exploring How Speech Language Models Remember and Think," _IEEE Transactions on Audio, Speech and Language Processing_ (accepted)
+Jinchuan Tian, Bo-Hao Su, Siddhant Arora, Jiatong Shi, William Chen, Keita Goto, Takashi Maekaku, Yusuke Shinohara, Chao-Han Huck Yang, and **Shinji Watanabe**, "Opus-Chat: Exploring How Speech Language Models Remember and Think," _IEEE Transactions on Audio, Speech and Language Processing_
 
-Jiatong Shi, Jionghao Han, Yichen Lu, Santiago Pascual, Pengfei Wu, Chenye Cui, **Shinji Watanabe**, CHAO WENG, Cong Zhou, "Speech-DRAME: Human-Aligned Evaluation for Speech Role-Play," _Transactions on Machine Learning Research (TMLR)_ (accepted)
+Jiatong Shi, Jionghao Han, Yichen Lu, Santiago Pascual, Pengfei Wu, Chenye Cui, **Shinji Watanabe**, CHAO WENG, Cong Zhou, "Speech-DRAME: Human-Aligned Evaluation for Speech Role-Play," _Transactions on Machine Learning Research (TMLR)_
 
 Yoshiaki Bando, Tomohiko Nakamura, Satoru Fukayama, and **Shinji Watanabe**, "Online Frontend System for Multi-Talker DSR Using Neural Blind Source Separation and Diarization,” *IEEE Transactions on Audio, Speech and Language Processing*, pp. 3698--3713 (2026)
 
-Hiroaki Sato, Asahi Sakuma, Ryuga Sugano, Tadashi Kumano, Yoshihiko Kawai, **Shinji Watanabe**, and Tetsuji Ogawa, "Uncertainty-Based Streaming ASR with Evidential Deep Learning," *IEEE Open Journal of Signal Processing* (accepted)
+Hiroaki Sato, Asahi Sakuma, Ryuga Sugano, Tadashi Kumano, Yoshihiko Kawai, **Shinji Watanabe**, and Tetsuji Ogawa, "Uncertainty-Based Streaming ASR with Evidential Deep Learning," *IEEE Open Journal of Signal Processing*
 
 Hexin Liu, Xiangyu Zhang, Haoyang Zhang, Leibny Paola Garcia-Perera, Andy W. H. Khong, Eng Siong Chng, and **Shinji Watanabe**, "Aligning Speech to Languages to Enhance Code-switching Speech Recognition,” *IEEE Transactions on Audio, Speech and Language Processing*, pp. 4712--4725 (2025)
 
-Minsu Kim, Jee-weon Jung, Hyeongseop Rha, Soumi Maiti, Siddhant Arora, Xuankai Chang, **Shinji Watanabe**, and Yong Man Ro, "TMT: Tri-Modal Translation between Speech, Image, and Text by Processing Different Modalities as Different Languages," *IEEE Transactions on Multimedia* (accepted)
+Minsu Kim, Jee-weon Jung, Hyeongseop Rha, Soumi Maiti, Siddhant Arora, Xuankai Chang, **Shinji Watanabe**, and Yong Man Ro, "TMT: Tri-Modal Translation between Speech, Image, and Text by Processing Different Modalities as Different Languages," *IEEE Transactions on Multimedia*
 
 Yoshiki Masuyama, Xuankai Chang, Wangyou Zhang, Samuele Cornell, Zhong-Qiu Wang, Nobutaka Ono, Yanmin Qian and **Shinji Watanabe**, "An End-to-End Integration of Speech Separation and Recognition with Self-Supervised Learning Representation," *Computer Speech & Language, p. 101813* (2026)
 
@@ -323,43 +323,43 @@ Chan-Jan Hsu, Jaeyeon Kim, Chao-Han Huck Yang, **Shinji Watanabe**, Hung-yi Lee,
 
 Jinchuan Tian, Haoran Wang, Bo-Hao Su, Chien-yu Huang, Qingzheng Wang, Jiatong Shi, William Chen, Xun Gong, Siddhant Arora, Chin-Jou Li, Masao Someki, Takashi Maekaku, Yusuke Shinohara, Jin Sakuma, Keita Goto, Chao-Han Huck Yang, and **Shinji Watanabe**, "Bagpiper: Solving Open-Ended Audio Tasks via Rich Captions," *Proc. COLM'26* (accepted)
 
-William Chen, Shinnosuke Takamichi, Sayaka Shiota, Satoru Fukayama, Samuele Cornell, and **Shinji Watanabe**, ”YODAS v3: Over 1 Million Hours of High-Bandwidth, Stereophonic, Multilingual Speech," *Proc. Interspeech'26* (accepted)
+William Chen, Shinnosuke Takamichi, Sayaka Shiota, Satoru Fukayama, Samuele Cornell, and **Shinji Watanabe**, ”YODAS v3: Over 1 Million Hours of High-Bandwidth, Stereophonic, Multilingual Speech," *Proc. Interspeech'26*
 
-Alexander Polok, Ivan Medennikov, Jan Černocký, **Shinji Watanabe**, Lukáš Burget, and Samuele Cornell, "Mind the Gap: Impact of Synthetic Conversational Data on Multi-Talker ASR and Speaker Diarization," *Proc. Interspeech'26* (accepted)
+Alexander Polok, Ivan Medennikov, Jan Černocký, **Shinji Watanabe**, Lukáš Burget, and Samuele Cornell, "Mind the Gap: Impact of Synthetic Conversational Data on Multi-Talker ASR and Speaker Diarization," *Proc. Interspeech'26*
 
-Alexander Polok, Samuele Cornell, Sathvik Udupa, Jan Černocký, **Shinji Watanabe**, and Lukáš Burget, "Grounding Spoken LLMs in Multi-Speaker Audio via Diarization Conditioning," *Proc. Interspeech'26* (accepted)
+Alexander Polok, Samuele Cornell, Sathvik Udupa, Jan Černocký, **Shinji Watanabe**, and Lukáš Burget, "Grounding Spoken LLMs in Multi-Speaker Audio via Diarization Conditioning," *Proc. Interspeech'26*
 
-Xun Gong, Jinchuan Tian, Haoran Wang, William Chen, **Shinji Watanabe**, and Yanmin Qian, "Bagpiper-Edit: Zero-Shot Open-Ended Audio Editing via Rich-Caption," *Proc. Interspeech'26* (accepted)
+Xun Gong, Jinchuan Tian, Haoran Wang, William Chen, **Shinji Watanabe**, and Yanmin Qian, "Bagpiper-Edit: Zero-Shot Open-Ended Audio Editing via Rich-Caption," *Proc. Interspeech'26*
 
-Jinchuan Tian, Haoran Wang, Siddhant Arora, Takashi Maekaku, Keita Goto, Jin Sakuma, Yusuke Shinohara, Chao-Han Huck Yang, and **Shinji Watanabe**, "Bagpiper-TTS: Natural Language Guided Universal Speech Synthesis," *Proc. Interspeech'26* (accepted)
+Jinchuan Tian, Haoran Wang, Siddhant Arora, Takashi Maekaku, Keita Goto, Jin Sakuma, Yusuke Shinohara, Chao-Han Huck Yang, and **Shinji Watanabe**, "Bagpiper-TTS: Natural Language Guided Universal Speech Synthesis," *Proc. Interspeech'26*
 
-Zhuoyan Tao, Jiatong Shi, Hye-jin Shim, and **Shinji Watanabe**, "ANCHOR: Autoregressive Non-intrusive Chunk-Ordered Refinement for Joint Multi-Resolution Speech Quality Modeling," *Proc. Interspeech'26* (accepted)
+Zhuoyan Tao, Jiatong Shi, Hye-jin Shim, and **Shinji Watanabe**, "ANCHOR: Autoregressive Non-intrusive Chunk-Ordered Refinement for Joint Multi-Resolution Speech Quality Modeling," *Proc. Interspeech'26*
 
-Haoran Wang, Jinchuan Tian, Siddhant Arora, and **Shinji Watanabe**, "An Efficient vLLM-Based Inference Pipeline for Unified Audio Understanding and Generation," *Proc. Interspeech'26* (accepted)
+Haoran Wang, Jinchuan Tian, Siddhant Arora, and **Shinji Watanabe**, "An Efficient vLLM-Based Inference Pipeline for Unified Audio Understanding and Generation," *Proc. Interspeech'26*
 
-Shikhar Bharadwaj, Chin-Jou Li, Kwanghee Choi, Eunjung Yeo, William Chen, **Shinji Watanabe**, and David Mortensen "An Empirical Recipe for Universal Phone Recognition," *Proc. Interspeech'26* (accepted)
+Shikhar Bharadwaj, Chin-Jou Li, Kwanghee Choi, Eunjung Yeo, William Chen, **Shinji Watanabe**, and David Mortensen "An Empirical Recipe for Universal Phone Recognition," *Proc. Interspeech'26*
 
-Yosuke Kashiwagi, Osamu Take, Hayato Futami, Emiru Tsunoo, Siddhant Arora, and **Shinji Watanabe**, "Speaker-Aware Hypothesis Clustering and Merging for Target-Speaker-free and Target-Speaker Multi-Talker ASR," *Proc. Interspeech'26* (accepted)
+Yosuke Kashiwagi, Osamu Take, Hayato Futami, Emiru Tsunoo, Siddhant Arora, and **Shinji Watanabe**, "Speaker-Aware Hypothesis Clustering and Merging for Target-Speaker-free and Target-Speaker Multi-Talker ASR," *Proc. Interspeech'26*
 
-Wei Wang, Wangyou Zhang, Chenda Li, Jiahe Wang, Marvin Sach, Kohei Saijo, Samuele Cornell, Yihui Fu, Zhaoheng Ni, Mengxiao Bi, Tim Fingscheidt, **Shinji Watanabe**, and Yanmin Qian, "URGENT-MOS: Unified Multi-Metric and Preference Learning for Robust Speech Quality Assessment," *Proc. Interspeech'26* (accepted)
+Wei Wang, Wangyou Zhang, Chenda Li, Jiahe Wang, Marvin Sach, Kohei Saijo, Samuele Cornell, Yihui Fu, Zhaoheng Ni, Mengxiao Bi, Tim Fingscheidt, **Shinji Watanabe**, and Yanmin Qian, "URGENT-MOS: Unified Multi-Metric and Preference Learning for Robust Speech Quality Assessment," *Proc. Interspeech'26*
 
-Keita Goto, Takashi Maekaku, Jin Sakuma, Jinchuan Tian, Yusuke Shinohara, and **Shinji Watanabe**, "Online Predictive Coding for Dual-Mode Self-Supervised Speech Models," *Proc. Interspeech'26* (accepted)
+Keita Goto, Takashi Maekaku, Jin Sakuma, Jinchuan Tian, Yusuke Shinohara, and **Shinji Watanabe**, "Online Predictive Coding for Dual-Mode Self-Supervised Speech Models," *Proc. Interspeech'26*
 
-Kazuki Yano, Jun Suzuki, and **Shinji Watanabe**, "Adapting Text LLMs to Speech via Multimodal Depth Up-Scaling," *Proc. Interspeech'26* (accepted)
+Kazuki Yano, Jun Suzuki, and **Shinji Watanabe**, "Adapting Text LLMs to Speech via Multimodal Depth Up-Scaling," *Proc. Interspeech'26*
 
-Sathvik Udupa, **Shinji Watanabe**, Petr Schwarz, and Jan Černocký, "Endpoint Anticipation for Low-Latency Spoken Dialogue," *Proc. Interspeech'26* (accepted)
+Sathvik Udupa, **Shinji Watanabe**, Petr Schwarz, and Jan Černocký, "Endpoint Anticipation for Low-Latency Spoken Dialogue," *Proc. Interspeech'26*
 
-Masao Someki, Alexander Polok, Carlos Carvalho, Chyi-Jiunn Lin, Da-Hee Yang, Jiatong Shi, Jinchuan Tian, Nelson Enrique Yalta Soplin, Samuele Cornell, Siddhant Arora, Francisco Teixeira, Wei Wang, William Chen, Alberto Abad, Chenda Li, **Shinji Watanabe**, and Wangyou Zhang, "ESPnet3: Infrastructure for Scalable Speech and Audio Research in the Foundation Model Era," *Proc. Interspeech'26* (accepted)
+Masao Someki, Alexander Polok, Carlos Carvalho, Chyi-Jiunn Lin, Da-Hee Yang, Jiatong Shi, Jinchuan Tian, Nelson Enrique Yalta Soplin, Samuele Cornell, Siddhant Arora, Francisco Teixeira, Wei Wang, William Chen, Alberto Abad, Chenda Li, **Shinji Watanabe**, and Wangyou Zhang, "ESPnet3: Infrastructure for Scalable Speech and Audio Research in the Foundation Model Era," *Proc. Interspeech'26*
 
-Naohiro Tawara, Samuele Cornell, Alexander Polok, Marc Delcroix, Lukáš Burget, and **Shinji Watanabe**, "Who Spoke What When? Evaluating Spoken Language Models for Conversational ASR with Semantic and Overlap-Aware Metrics," *Proc. Interspeech'26* (accepted)
+Naohiro Tawara, Samuele Cornell, Alexander Polok, Marc Delcroix, Lukáš Burget, and **Shinji Watanabe**, "Who Spoke What When? Evaluating Spoken Language Models for Conversational ASR with Semantic and Overlap-Aware Metrics," *Proc. Interspeech'26*
 
-Ryo Fukuda, Takatomo Kano, Siddhant Arora, Marc Delcroix, Naohiro Tawara, Atsunori Ogawa, Yuya Chiba, Atsushi Ando, William Chen, and **Shinji Watanabe**, "Evaluating Large Language Models Abilities for Addressee, Turn-change, and Next Speaker Prediction in Meetings," *Proc. Interspeech'26* (accepted)
+Ryo Fukuda, Takatomo Kano, Siddhant Arora, Marc Delcroix, Naohiro Tawara, Atsunori Ogawa, Yuya Chiba, Atsushi Ando, William Chen, and **Shinji Watanabe**, "Evaluating Large Language Models Abilities for Addressee, Turn-change, and Next Speaker Prediction in Meetings," *Proc. Interspeech'26*
 
-Abinay Reddy Naini, Jaeyeon Kim, Chao-Han Huck Yang, **Shinji Watanabe**, and Carlos Busso, "Comparative Reasoning: Making an Audio Language Model Better at Comparing Emotions," *Proc. Interspeech'26* (accepted)
+Abinay Reddy Naini, Jaeyeon Kim, Chao-Han Huck Yang, **Shinji Watanabe**, and Carlos Busso, "Comparative Reasoning: Making an Audio Language Model Better at Comparing Emotions," *Proc. Interspeech'26*
 
-Daigo Takizawa, Tomohiko Nakamura, Samuele Cornell, William Chen, Satoru Fukayama, and **Shinji Watanabe**, "Dissecting Sensitivity to Training Language in Self-Supervised Speech Learning Using Neural Audio Codec Tokens," *Proc. Interspeech'26* (accepted)
+Daigo Takizawa, Tomohiko Nakamura, Samuele Cornell, William Chen, Satoru Fukayama, and **Shinji Watanabe**, "Dissecting Sensitivity to Training Language in Self-Supervised Speech Learning Using Neural Audio Codec Tokens," *Proc. Interspeech'26*
 
-Zakaria Aldeneh, Skyler Seto, Maureen de Seyssel, Jie Chi, Zijin Gu, Takuya Higuchi, Jee-weon Jung, **Shinji Watanabe**, David Grangier, Barry-John Theobald, and Tatiana Likhomanenko, "Which Data Matter? Embedding-Based Data Selection for Speech Recognition," *Proc. Interspeech'26* (accepted)
+Zakaria Aldeneh, Skyler Seto, Maureen de Seyssel, Jie Chi, Zijin Gu, Takuya Higuchi, Jee-weon Jung, **Shinji Watanabe**, David Grangier, Barry-John Theobald, and Tatiana Likhomanenko, "Which Data Matter? Embedding-Based Data Selection for Speech Recognition," *Proc. Interspeech'26*
 
 Esther Sun, Bo-Hao Su, Abinay Reddy Naini, **Shinji Watanabe**, and Carlos Busso, "ADEPT: RL-Aligned Agentic Decoding of Emotion via Evidence Probing Tools — From Consensus Learning to Ambiguity-Driven Emotion Reasoning," *Proc. ICML'26*
 
@@ -381,29 +381,29 @@ Zhen Wan, Chao-Han Huck Yang, Jinchuan Tian, Hanrong Ye, Ankita Pasad, Szu-Wei F
 
 Siddhant Arora, Jinchuan Tian, Jiatong Shi, Hayato Futami, Yosuke Kashiwagi, Emiru Tsunoo, and **Shinji Watanabe**, "Optimizing Conversational Quality in Spoken Dialogue Systems with Reinforcement Learning from AI Feedback," *Proc. Findings of ACL'26*
 
-Jinchuan Tian, Sang-gil Lee, Zhifeng Kong, Sreyan Ghosh, Arushi Goel, Chao-Han Huck Yang, Wenliang Dai, Zihan Liu, Hanrong Ye, **Shinji Watanabe**, Mohammad Shoeybi, Bryan Catanzaro, Rafael Valle, and Wei Ping, "UALM: Unified Audio Language Model for Understanding, Generation and Reasoning," *Proc. ICLR'26* (accepted)
+Jinchuan Tian, Sang-gil Lee, Zhifeng Kong, Sreyan Ghosh, Arushi Goel, Chao-Han Huck Yang, Wenliang Dai, Zihan Liu, Hanrong Ye, **Shinji Watanabe**, Mohammad Shoeybi, Bryan Catanzaro, Rafael Valle, and Wei Ping, "UALM: Unified Audio Language Model for Understanding, Generation and Reasoning," *Proc. ICLR'26*
 
 Amir Ivry, Samuele Cornell, and **Shinji Watanabe**, "MAPSS: Manifold-based Assessment of Perceptual Source Separation," *Proc. ICLR'26* (accepted)
 
 Chenda Li, Wei Wang, Marvin Sach, Wangyou Zhang, Kohei Saijo, Samuele Cornell, Yihui Fu, Zhaoheng Ni, Tim Fingscheidt, **Shinji Watanabe**, and Yanmin Qian, "ICASSP 2026 URGENT Speech Enhancement Challenge," *Proc. ICASSP'26* (Grand Challenge, accepted)
 
-Pu Wang, **Shinji Watanabe**, and Hugo Van hamme, "SSVD-O: Parameter-Efficient Fine-Tuning with Structured SVD for Speech Recognition, " *Proc. ICASSP'26* (accepted)
+Pu Wang, **Shinji Watanabe**, and Hugo Van hamme, "SSVD-O: Parameter-Efficient Fine-Tuning with Structured SVD for Speech Recognition, " *Proc. ICASSP'26*
 
-Bo-Hao Su, Hui-Ying Shih, Jinchuan Tian, Jiatong Shi, Chi-Chun Lee, Carlos Busso, and **Shinji Watanabe**, "Reasoning Beyond Majority Vote: An Explainable SpeechLM Framework for Speech Emotion Recognition, " *Proc. ICASSP'26* (accepted)
+Bo-Hao Su, Hui-Ying Shih, Jinchuan Tian, Jiatong Shi, Chi-Chun Lee, Carlos Busso, and **Shinji Watanabe**, "Reasoning Beyond Majority Vote: An Explainable SpeechLM Framework for Speech Emotion Recognition, " *Proc. ICASSP'26*
 
-Marvin Sach, Yihui Fu, Kohei Saijo, Wangyou Zhang, Samuele Cornell, Robin Scheibler, Chenda Li, Zhaoheng Ni, Anurag Kumar, Wei Wang, Yanmin Qian, **Shinji Watanabe**, and Tim Fingscheidt, "2025 URGENT Speech Enhancement Challenge Multilingual P.808 Listening Tests: Approach And Results, " *Proc. ICASSP'26* (accepted)
+Marvin Sach, Yihui Fu, Kohei Saijo, Wangyou Zhang, Samuele Cornell, Robin Scheibler, Chenda Li, Zhaoheng Ni, Anurag Kumar, Wei Wang, Yanmin Qian, **Shinji Watanabe**, and Tim Fingscheidt, "2025 URGENT Speech Enhancement Challenge Multilingual P.808 Listening Tests: Approach And Results, " *Proc. ICASSP'26*
 
 Guan-Ting Lin, Shih-Yun Shan Kuan, Qirui Wang, Jiachen Lian, Tingle Li, **Shinji Watanabe**, and Hung-yi Lee, "Full-Duplex-Bench V1.5: Evaluating Overlap Handling for Full-Duplex Speech Models, " *Proc. ICASSP'26*, pp. 19447--19451 (2026)
 
-Muhammad Shakeel, Yosuke Fukumoto, Chikara Maeda, Chyi-Jiunn Lin, and **Shinji Watanabe**, "CALM: Joint Contextual Acoustic-Linguistic Modeling for Personalization of Multi-Speaker ASR, " *Proc. ICASSP'26* (accepted)
+Muhammad Shakeel, Yosuke Fukumoto, Chikara Maeda, Chyi-Jiunn Lin, and **Shinji Watanabe**, "CALM: Joint Contextual Acoustic-Linguistic Modeling for Personalization of Multi-Speaker ASR, " *Proc. ICASSP'26*
 
-Kentaro Onda, Hayato Futami, Yosuke Kashiwagi, Emiru Tsunoo, and **Shinji Watanabe**, "Phonological Tokenizer: Prosody-Aware Phonetic Token via Multi-Objective Fine-Tuning With Differentiable K-Means, " *Proc. ICASSP'26* (accepted)
+Kentaro Onda, Hayato Futami, Yosuke Kashiwagi, Emiru Tsunoo, and **Shinji Watanabe**, "Phonological Tokenizer: Prosody-Aware Phonetic Token via Multi-Objective Fine-Tuning With Differentiable K-Means, " *Proc. ICASSP'26*
 
-Keita Goto, Takashi Maekaku, Jin Sakuma, Jinchuan Tian, Yusuke Shinohara, and **Shinji Watanabe**, "Online Register For Dual-Mode Self-Supervised Speech Models: Mitigating the Lack of Future Context, " *Proc. ICASSP'26* (accepted)
+Keita Goto, Takashi Maekaku, Jin Sakuma, Jinchuan Tian, Yusuke Shinohara, and **Shinji Watanabe**, "Online Register For Dual-Mode Self-Supervised Speech Models: Mitigating the Lack of Future Context, " *Proc. ICASSP'26*
 
-Zili Huang, Matthew Maciejewski, Leibny Paola Garcia Perera, **Shinji Watanabe**, and Sanjeev Khudanpur, "CSPB: Conversational Speech Processing Benchmark for Self-supervised Speech Models," *Proc. EACL'26* (accepted)
+Zili Huang, Matthew Maciejewski, Leibny Paola Garcia Perera, **Shinji Watanabe**, and Sanjeev Khudanpur, "CSPB: Conversational Speech Processing Benchmark for Self-supervised Speech Models," *Proc. EACL'26*
 
-Haoran Wang, Jiatong Shi, Jinchuan Tian, Bohan Li, Kai Yu, and **Shinji Watanabe**, "BSCodec: A Band-Split Neural Codec for High-Quality Universal Audio Reconstruction," *Proc. EACL'26* (accepted)
+Haoran Wang, Jiatong Shi, Jinchuan Tian, Bohan Li, Kai Yu, and **Shinji Watanabe**, "BSCodec: A Band-Split Neural Codec for High-Quality Universal Audio Reconstruction," *Proc. EACL'26*
 
 Jiatong Shi, Yifan Cheng, Bo-Hao Su, Hye-jin Shim, Jinchuan Tian, Samuele Cornell, Yiwen Zhao, Siddhant Arora, and **Shinji Watanabe**, "ARECHO: Autoregressive Evaluation via Chain-Based Hypothesis Optimization for Speech Multi-Metric Estimation," *Proc. NeurIPS'25*, pp. 99635--99680 (2025)
 
@@ -411,31 +411,31 @@ Fabian Retkowski, Maike Züfle, Andreas Sudmann, Dinah Pfau, **Shinji Watanabe**
 
 Ryuga Sugano, Hiroaki Sato, Asahi Sakuma, Tadashi Kumano, Yoshihiko Kawai, and **Shinji Watanabe**, "Phoneme-grapheme Dictionary-based Prompting for Robust Proper Noun Recognition in Japanese ASR," *Proc. APSIPA ASC'25*, pp. 968--973 (2025)
 
-Leander Maben, Gayathri Lakshmy, Srijith Radhakrishnan, Siddhant Arora, and **Shinji Watanabe**, "AURA: Agent for Understanding, Reasoning, and Automated Tool Use in Voice-Driven Tasks," *Proc. ASRU'25 Demo*(accepted)
+Leander Maben, Gayathri Lakshmy, Srijith Radhakrishnan, Siddhant Arora, and **Shinji Watanabe**, "AURA: Agent for Understanding, Reasoning, and Automated Tool Use in Voice-Driven Tasks," *Proc. ASRU'25 Demo*
 
-Jiatong Shi, Bo-Hao Su, Shikhar Bharadwaj, Yiwen Zhao, Shih-Heng Wang, Jionghao Han, Haoran Wang, Wei Wang, Wenhao Feng, Yuxun Tang, Nezih Topaloğlu, Siddhant Arora, Jinchuan Tian, William Chen, Hye-jin Shim, Wangyou Zhang, Wen-Chin Huang, and **Shinji Watanabe**, "VERSA-v2: A Modular and Scalable Toolkit for Speech and Audio Evaluation with Expanded Metrics, Visualization, and LLM Integration," *Proc. ASRU'25 Demo*(accepted)
+Jiatong Shi, Bo-Hao Su, Shikhar Bharadwaj, Yiwen Zhao, Shih-Heng Wang, Jionghao Han, Haoran Wang, Wei Wang, Wenhao Feng, Yuxun Tang, Nezih Topaloğlu, Siddhant Arora, Jinchuan Tian, William Chen, Hye-jin Shim, Wangyou Zhang, Wen-Chin Huang, and **Shinji Watanabe**, "VERSA-v2: A Modular and Scalable Toolkit for Speech and Audio Evaluation with Expanded Metrics, Visualization, and LLM Integration," *Proc. ASRU'25 Demo*
 
-Takashi Maekaku, Keita Goto, Jinchuan Tian, Yusuke Shinohara, and **Shinji Watanabe**, "Evaluating Self-Supervised Speech Models via Text-based LLMs," *Proc. ASRU'25*(accepted)
+Takashi Maekaku, Keita Goto, Jinchuan Tian, Yusuke Shinohara, and **Shinji Watanabe**, "Evaluating Self-Supervised Speech Models via Text-based LLMs," *Proc. ASRU'25*
 
-Qingzheng Wang, Hye-jin Shim, Jiancheng Sun, and **Shinji Watanabe**, "Geolocation-Aware Robust Spoken Language Identification," *Proc. ASRU'25*(accepted)
+Qingzheng Wang, Hye-jin Shim, Jiancheng Sun, and **Shinji Watanabe**, "Geolocation-Aware Robust Spoken Language Identification," *Proc. ASRU'25*
 
-Yiwen Zhao, Jiatong Shi, Yuxun Tang, William Chen, and **Shinji Watanabe**, "Robust Training of Singing Voice Synthesis Using Prior and Posterior Uncertainty," *Proc. ASRU'25*(accepted)
+Yiwen Zhao, Jiatong Shi, Yuxun Tang, William Chen, and **Shinji Watanabe**, "Robust Training of Singing Voice Synthesis Using Prior and Posterior Uncertainty," *Proc. ASRU'25*
 
 Muhammad Shakeel, Yui Sudo, Yifan Peng, Chyi-Jiunn Lin, and **Shinji Watanabe**, "Unifying Diarization, Separation, and ASR with Multi-Speaker Encoder," *Proc. ASRU'25*, pp. 1--7 (2025)
 
-Jiatong Shi, Haoran Wang, William Chen, Chenda Li, Wangyou Zhang, Jinchuan Tian, and **Shinji Watanabe**, "PURE Codec: Progressive Unfolding of Residual Entropy for Speech Codec Learning," *Proc. ASRU'25*(accepted)
+Jiatong Shi, Haoran Wang, William Chen, Chenda Li, Wangyou Zhang, Jinchuan Tian, and **Shinji Watanabe**, "PURE Codec: Progressive Unfolding of Residual Entropy for Speech Codec Learning," *Proc. ASRU'25*
 
-Pu Wang, **Shinji Watanabe**, and Hugo Van hamme, "SSVD: Structured SVD for Parameter-Efficient Fine-Tuning and Benchmarking under Domain Shift in ASR," *Proc. ASRU'25*(accepted)
+Pu Wang, **Shinji Watanabe**, and Hugo Van hamme, "SSVD: Structured SVD for Parameter-Efficient Fine-Tuning and Benchmarking under Domain Shift in ASR," *Proc. ASRU'25*
 
-Chenda Li, Wangyou Zhang, Wei Wang, Robin Scheibler, Kohei Saijo, Samuele Cornell, Yihui Fu, Marvin Sach, Zhaoheng Ni, Anurag Kumar, Tim Fingscheidt, **Shinji Watanabe**, and Yanmin Qian, "Less is More: Data Curation Matters in Scaling Speech Enhancement," *Proc. ASRU'25*(accepted)
+Chenda Li, Wangyou Zhang, Wei Wang, Robin Scheibler, Kohei Saijo, Samuele Cornell, Yihui Fu, Marvin Sach, Zhaoheng Ni, Anurag Kumar, Tim Fingscheidt, **Shinji Watanabe**, and Yanmin Qian, "Less is More: Data Curation Matters in Scaling Speech Enhancement," *Proc. ASRU'25*
 
-Emiru Tsunoo, Hayato Futami, Yosuke Kashiwagi, Siddhant Arora, and **Shinji Watanabe**, "Spiralformer: Low Latency Encoder for Streaming Speech Recognition with Circular Layer Skipping and Early Exiting," *Proc. ASRU'25*(accepted)
+Emiru Tsunoo, Hayato Futami, Yosuke Kashiwagi, Siddhant Arora, and **Shinji Watanabe**, "Spiralformer: Low Latency Encoder for Streaming Speech Recognition with Circular Layer Skipping and Early Exiting," *Proc. ASRU'25*
 
-Jiahe Wang, Chenda Li, Wei Wang, Wangyou Zhang, Samuele Cornell, Marvin Sach, Robin Scheibler, Kohei Saijo, Yihui Fu, Zhaoheng Ni, Anurag Kumar, Tim Fingscheidt, **Shinji Watanabe**, and Yanmin Qian, "URGENT-PK: Perceptually-Aligned Ranking Model Designed for Speech Enhancement Competition," *Proc. ASRU'25*(accepted)
+Jiahe Wang, Chenda Li, Wei Wang, Wangyou Zhang, Samuele Cornell, Marvin Sach, Robin Scheibler, Kohei Saijo, Yihui Fu, Zhaoheng Ni, Anurag Kumar, Tim Fingscheidt, **Shinji Watanabe**, and Yanmin Qian, "URGENT-PK: Perceptually-Aligned Ranking Model Designed for Speech Enhancement Competition," *Proc. ASRU'25*
 
-Wei Wang, Wangyou Zhang, Chenda Li, JiaTong Shi, **Shinji Watanabe**, and Yanmin Qian, "Improving Speech Enhancement with Multi-Metric Supervision from Learned Quality Assessment," *Proc. ASRU'25*(accepted)
+Wei Wang, Wangyou Zhang, Chenda Li, JiaTong Shi, **Shinji Watanabe**, and Yanmin Qian, "Improving Speech Enhancement with Multi-Metric Supervision from Learned Quality Assessment," *Proc. ASRU'25*
 
-Sathvik Udupa, **Shinji Watanabe**, Petr Schwarz, and Jan Cernocky, "Streaming Endpointer for Spoken Dialogue using Neural Audio Codecs and Label-Delayed Training," *Proc. ASRU'25*(accepted)
+Sathvik Udupa, **Shinji Watanabe**, Petr Schwarz, and Jan Cernocky, "Streaming Endpointer for Spoken Dialogue using Neural Audio Codecs and Label-Delayed Training," *Proc. ASRU'25*
 
 Jiatong Shi, Chunlei Zhang, Jinchuan Tian, Junrui Ni, Hao Zhang, **Shinji Watanabe**, and Dong Yu, "Continual Pre-training for Codec-Based Speech LLMs: Balancing Understanding and Generation," *Proc. ASRU'25*, pp. 1--8 (2025)
 
@@ -491,7 +491,7 @@ Hyung-gun Chi, Zakaria Aldeneh, Tatiana Likhomanenko, Oggi Rudovic, Takuya Higuc
 
 Zhen Wan, Chao-Han Huck Yang, Yahan Yu, Jinchuan Tian, Sheng Li, Ke Hu, Zhehuai Chen, **Shinji Watanabe**, Fei Cheng, Chenhui Chu, and Sadao Kurohashi, "SpeechIQ: Speech-Agentic Intelligence Quotient Across Cognitive Levels in Voice Understanding by Large Language Models," *Proc. ACL'25*, pp. 30381--30398 (2025)
 
-William Chen, Jinchuan Tian, Yifan Peng, Brian Yan, Chao-Han Huck Yang, and **Shinji Watanabe**, "OWLS: Scaling Laws for Multilingual Speech Recognition and Translation Models," *Proc. ICML'25*(accepted)
+William Chen, Jinchuan Tian, Yifan Peng, Brian Yan, Chao-Han Huck Yang, and **Shinji Watanabe**, "OWLS: Scaling Laws for Multilingual Speech Recognition and Translation Models," *Proc. ICML'25*
 
 Siddhant Arora, Yifan Peng, Jiatong Shi, Jinchuan Tian, William Chen, Shikhar Bharadwaj, Hayato Futami, Yosuke Kashiwagi, Emiru Tsunoo, Shuichiro Shimizu, Vaibhav Srivastav, and **Shinji Watanabe**, "ESPnet-SDS: Unified Toolkit and Demo for Spoken Dialogue Systems," *Proc. NAACL'25 Demo Track*, pp. 248--259 (2025)
 
@@ -503,11 +503,11 @@ Kwanghee Choi, Eunjung Yeo, Kalvin Chang, **Shinji Watanabe**, and David R Morte
 
 Yifan Peng, Krishna C Puvvada, Zhehuai Chen, Piotr Zelasko, He Huang, Kunal Dhawan, Ke Hu, **Shinji Watanabe**, Jagadeesh Balam, and Boris Ginsburg, "VoiceTextBlender: Augmenting Large Language Models with Speech Capabilities via Single-Stage Joint Speech-Text Supervised Fine-Tuning," *Proc. NAACL'25*, pp. 5787--5802 (2025)
 
-Chien-yu Huang, Wei-Chih Chen, Shu-wen Yang, Andy T. Liu, Chen-An Li, Yu-Xiang Lin, Wei-Cheng Tseng, Anuj Diwan, Yi-Jen Shih, Jiatong Shi, William Chen, Xuanjun Chen, Chi-Yuan Hsiao, Puyuan Peng, Shih-Heng Wang, Chun-Yi Kuan, Ke-Han Lu, Kai-Wei Chang, Chih-Kai Yang, Fabian Ritter-Gutierrez, Ming To Chuang, Kuan-Po Huang, Siddhant Arora, You-Kuan Lin, Eunjung Yeo, Kalvin Chang, Chung-Ming Chien, Kwanghee Choi, Cheng-Hsiu Hsieh, Yi-Cheng Lin, Chee-En Yu, I-Hsiang Chiu, Heitor R. Guimarães, Jionghao Han, Tzu-Quan Lin, Tzu-Yuan Lin, Homu Chang, Ting-Wu Chang, Chun Wei Chen, Shou-Jen Chen, Yu-Hua Chen, Hsi-Chun Cheng, Kunal Dhawan, Jia-Lin Fang, Shi-Xin Fang, Kuan-Yu Fang Chiang, Chi An Fu, Hsien-Fu Hsiao, Ching Yu Hsu, Shao-Syuan Huang, Lee Chen Wei, Hsi-Che Lin, Hsuan-Hao Lin, Hsuan-Ting Lin, Jian-Ren Lin, Ting-Chun Liu, Li-Chun Lu, Tsung-Min Pai, Ankita Pasad, Shih-Yun Shan Kuan, Suwon Shon, Yuxun Tang, Yun-Shao Tsai, Jui-Chiang Wei, Tzu-Chieh Wei, Chengxi Wu, Dien-Ruei Wu, Chao-Han Huck Yang, Chieh-Chi Yang, Jia Qi Yip, Shao-Xiang Yuan, Vahid Noroozi, Zhehuai Chen, Haibin Wu, Karen Livescu, David Harwath, **Shinji Watanabe**, Hung-yi Lee, "Dynamic-SUPERB Phase-2: A Collaboratively Expanding Benchmark for Measuring the Capabilities of Spoken Language Models with 180 Tasks," *Proc. ICLR'25*(accepted)
+Chien-yu Huang, Wei-Chih Chen, Shu-wen Yang, Andy T. Liu, Chen-An Li, Yu-Xiang Lin, Wei-Cheng Tseng, Anuj Diwan, Yi-Jen Shih, Jiatong Shi, William Chen, Xuanjun Chen, Chi-Yuan Hsiao, Puyuan Peng, Shih-Heng Wang, Chun-Yi Kuan, Ke-Han Lu, Kai-Wei Chang, Chih-Kai Yang, Fabian Ritter-Gutierrez, Ming To Chuang, Kuan-Po Huang, Siddhant Arora, You-Kuan Lin, Eunjung Yeo, Kalvin Chang, Chung-Ming Chien, Kwanghee Choi, Cheng-Hsiu Hsieh, Yi-Cheng Lin, Chee-En Yu, I-Hsiang Chiu, Heitor R. Guimarães, Jionghao Han, Tzu-Quan Lin, Tzu-Yuan Lin, Homu Chang, Ting-Wu Chang, Chun Wei Chen, Shou-Jen Chen, Yu-Hua Chen, Hsi-Chun Cheng, Kunal Dhawan, Jia-Lin Fang, Shi-Xin Fang, Kuan-Yu Fang Chiang, Chi An Fu, Hsien-Fu Hsiao, Ching Yu Hsu, Shao-Syuan Huang, Lee Chen Wei, Hsi-Che Lin, Hsuan-Hao Lin, Hsuan-Ting Lin, Jian-Ren Lin, Ting-Chun Liu, Li-Chun Lu, Tsung-Min Pai, Ankita Pasad, Shih-Yun Shan Kuan, Suwon Shon, Yuxun Tang, Yun-Shao Tsai, Jui-Chiang Wei, Tzu-Chieh Wei, Chengxi Wu, Dien-Ruei Wu, Chao-Han Huck Yang, Chieh-Chi Yang, Jia Qi Yip, Shao-Xiang Yuan, Vahid Noroozi, Zhehuai Chen, Haibin Wu, Karen Livescu, David Harwath, **Shinji Watanabe**, Hung-yi Lee, "Dynamic-SUPERB Phase-2: A Collaboratively Expanding Benchmark for Measuring the Capabilities of Spoken Language Models with 180 Tasks," *Proc. ICLR'25*
 
-Siddhant Arora, Zhiyun Lu, Chung-Cheng Chiu, Ruoming Pang, and **Shinji Watanabe**, "Talking Turns: Benchmarking Audio Foundation Models on Turn-Taking Dynamics," *Proc. ICLR'25*(accepted)
+Siddhant Arora, Zhiyun Lu, Chung-Cheng Chiu, Ruoming Pang, and **Shinji Watanabe**, "Talking Turns: Benchmarking Audio Foundation Models on Turn-Taking Dynamics," *Proc. ICLR'25*
 
-Masao Someki, Yifan Peng, Siddhant Arora, Markus Müller, Athanasios Mouchtaris, Grant Strimel, Jing Liu, and **Shinji Watanabe**, "Context-aware Dynamic Pruning for Speech Foundation Models," *Proc. ICLR'25*(accepted)
+Masao Someki, Yifan Peng, Siddhant Arora, Markus Müller, Athanasios Mouchtaris, Grant Strimel, Jing Liu, and **Shinji Watanabe**, "Context-aware Dynamic Pruning for Speech Foundation Models," *Proc. ICLR'25*
 
 Tomohiko Nakamura, Kwanghee Choi, Keigo Hojo, Yoshiaki Bando, Satoru Fukayama, and **Shinji Watanabe**, "Discrete Speech Unit Extraction via Independent Component Analysis," *Proc. ICASSP Workshops (ICASSPW'25)*, pp. 1--5 (2025)
 
@@ -603,7 +603,7 @@ Yifan Peng, Yui Sudo, Muhammad Shakeel, and **Shinji Watanabe**, "OWSM-CTC: An O
 
 Siddhant Arora, Ankita Pasad, Chung-Ming Chien, Jionghao Han, Roshan Sharma, Jee-weon Jung, Hira Dhamyal, William Chen, Suwon Shon, Hung-yi Lee, Karen Livescu, and **Shinji Watanabe**, "On the Evaluation of Speech Foundation Models for Spoken Language Understanding," *Proc. Findings of ACL'24*, pp. 11923--11938 (2024)
 
-Zhong-Qiu Wang, Anurag Kumar, and **Shinji Watanabe**, "Cross-Talk Reduction," *Proc. IJCAI'24*(accepted)
+Zhong-Qiu Wang, Anurag Kumar, and **Shinji Watanabe**, "Cross-Talk Reduction," *Proc. IJCAI'24*
 
 Siddhant Arora, Hayato Futami, Jee-weon Jung, Yifan Peng, Roshan Sharma, Yosuke Kashiwagi, Emiru Tsunoo, Karen Livescu, and **Shinji Watanabe**, "UniverSLU: Universal Spoken Language Understanding for Diverse Tasks with Natural Language Instructions, " *Proc. NAACL'24*, pp. 2754--2774 (2024)
 
@@ -675,7 +675,7 @@ Roshan Sharma, William Chen, Takatomo Kano, Ruchira Sharma, Atsunori Ogawa, Sidd
 
 Yuya Fujita, **Shinji Watanabe**, Xuankai Chang, and Takashi Maekaku, "LV-CTC: Non-autoregressive ASR with CTC and latent variable models," *Proc. ASRU'23*, pp. 1--6 (2023)
 
-Zhong-Qiu Wang and **Shinji Watanabe**, "UNSSOR: Unsupervised Neural Speech Separation by Leveraging Over-determined Training Mixtures," *Proc. NeurIPS'23*(accepted)
+Zhong-Qiu Wang and **Shinji Watanabe**, "UNSSOR: Unsupervised Neural Speech Separation by Leveraging Over-determined Training Mixtures," *Proc. NeurIPS'23*
 
 Yoshiki Masuyama, Xuankai Chang, Wangyou Zhang, Samuele Cornell, Zhong-Qiu Wang, Nobutaka Ono, Yanmin Qian, and **Shinji Watanabe**, "Exploring the Integration of Speech Separation and Recognition with Self-Supervised Learning Representation," *Proc. WASPAA'23*, pp. 1--5 (2023)
 
@@ -717,15 +717,15 @@ Brian Yan, Jiatong Shi, Yun Tang, Hirofumi Inaguma, Yifan Peng, Siddharth Dalmia
 
 Hirofumi Inaguma, Sravya Popuri, Ilia Kulikov, Peng-Jen Chen, Changhan Wang, Yu-An Chung, Yun Tang, Ann Lee, **Shinji Watanabe**, and Juan Pino, "UnitY: Two-pass Direct Speech-to-speech Translation with Discrete Units," *Proc. ACL'23*, pp. 15655--15680 (2023)
 
-Suwon Shon, Siddhant Arora, Chyi-Jiunn Lin, Ankita Pasad, Felix Wu, Roshan S Sharma, Wei-Lun Wu, Hung-yi Lee, Karen Livescu and **Shinji Watanabe**, "SLUE Phase-2: A Benchmark Suite of Diverse Spoken Language Understanding Tasks," *Proc. ACL'23 (accepted*
+Suwon Shon, Siddhant Arora, Chyi-Jiunn Lin, Ankita Pasad, Felix Wu, Roshan S Sharma, Wei-Lun Wu, Hung-yi Lee, Karen Livescu and **Shinji Watanabe**, "SLUE Phase-2: A Benchmark Suite of Diverse Spoken Language Understanding Tasks," *Proc. ACL'23*
 
-Hainan Xu, Fei Jia, Somshubra Majumdar, He Huang, **Shinji Watanabe**, and Boris Ginsburg, "Efficient Sequence Transduction by Jointly Predicting Tokens and Durations," *Proc. ICML'23*(accepted)
+Hainan Xu, Fei Jia, Somshubra Majumdar, He Huang, **Shinji Watanabe**, and Boris Ginsburg, "Efficient Sequence Transduction by Jointly Predicting Tokens and Durations," *Proc. ICML'23*
 
 Takaaki Saeki, Soumi Maiti, Xinjian Li, **Shinji Watanabe**, Shinnosuke Takamichi, and Hiroshi Saruwatari "Learning to Speak from Text: Zero-Shot Multilingual Text-to-Speech with Unsupervised Text Pretraining," *Proc. IJCAI'23*, pp. 5179--5187 (2023)
 
 Yifan Peng, Jaesong Lee, and **Shinji Watanabe**, "I3D: Transformer architectures with input-dependent dynamic depth for speech recognition," *Proc. ICASSP'23*, pp. 1--5 (2023)
 
-Junwei Huang, Karthik Ganesan, Soumi Maiti, Young Min Kim, Xuankai Chang, Paul Liang, and **Shinji Watanabe**, "FINDADAPTNET: Find and Insert Adapters by Learned Layer Importance," *Proc. ICASSP'23*(accepted)
+Junwei Huang, Karthik Ganesan, Soumi Maiti, Young Min Kim, Xuankai Chang, Paul Liang, and **Shinji Watanabe**, "FINDADAPTNET: Find and Insert Adapters by Learned Layer Importance," *Proc. ICASSP'23*
 
 Zhe Wang, Shilong Wu, Hang Chen, Mao-Kui He, Jun Du, Chin-Hui Lee, Jingdong Chen, **Shinji Watanabe**, Sabato Siniscalchi, Odette Scharenborg, Diyuan Liu, Baocai Yin, Jia Pan, Jianqing Gao, and Cong Liu, "The Multimodal Information Based Speech Processing (MISP) 2022 Challenge: Audio-Visual Diarization and Recognition," *Proc. ICASSP'23*, pp. 1--5 (2023)
 
@@ -783,7 +783,7 @@ Hainan Xu, Fei Jia, Somshubra Majumdar, **Shinji Watanabe**, and Boris Ginsburg,
 
 Brian Yan, Siddharth Dalmia, Yosuke Higuchi, Graham Neubig, Florian Metze, Alan W Black and **Shinji Watanabe**, "CTC Alignments Improve Autoregressive Translation," *Proc. EACL'23*, pp. 1623--1329 (2023)
 
-Jinchuan Tian, Brian Yan, Jianwei Yu, Chao Weng, Dong Yu, and **Shinji Watanabe**, "BAYES RISK CTC: CONTROLLABLE CTC ALIGNMENT IN SEQUENCE-TO-SEQUENCE TASKS," *Proc. ICLR'23*(accepted)
+Jinchuan Tian, Brian Yan, Jianwei Yu, Chao Weng, Dong Yu, and **Shinji Watanabe**, "BAYES RISK CTC: CONTROLLABLE CTC ALIGNMENT IN SEQUENCE-TO-SEQUENCE TASKS," *Proc. ICLR'23*
 
 Li-Wei Chen, Alexander Rudnicky, and **Shinji Watanabe**, "A Vector Quantized Approach for Text to Speech Synthesis on Real-World Spontaneous Speech," *Proc. AAAI'23*, pp. 12644--12652 (2023)
 
