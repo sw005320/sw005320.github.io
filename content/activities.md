@@ -720,6 +720,14 @@ Professor Biing-Hwang (Fred) Juang at Georgia Institute of Technology, Atlanta, 
 
 #### CMU student
 
+2026. 08 -: Sichen Jin
+
+2026. 08 -: Ting (Justin) Jiang
+
+2026. 08 -: Haeri Kim
+
+2026. 08 -: Chin-Jou Li
+
 2025. 08 -: Jaeyeon Kim (co-supervisor)
 
 2025. 08 -: Chien-yu Huang
@@ -773,6 +781,8 @@ Professor Biing-Hwang (Fred) Juang at Georgia Institute of Technology, Atlanta, 
 2020. 09 - 2022. 08: Siddharth Dalmia (co-supervisor)
 
 #### Visitor
+
+2026. 06 - 2026. 08: Chin-Jou Li (visiting scholar)
 
 2026. 10 - 2027. 03: Kazuki Yano (Tohoku University)
 
