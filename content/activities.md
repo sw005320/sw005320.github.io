@@ -708,15 +708,15 @@ Professor Biing-Hwang (Fred) Juang at Georgia Institute of Technology, Atlanta, 
 
 #### Post-doc
 
-2021. 08 - 2024. 07: Zhong-Qiu Wang
-
-2022. 03 - 2024. 08: Soumi Maiti
-
-2023. 05 - 2024. 09: Jee-Weon Jung
+2024. 02 - 2025. 05: Hye-jin Shim
 
 2023. 10 -: Samuele Cornell
 
-2024. 02 - 2025. 05: Hye-jin Shim
+2023. 05 - 2024. 09: Jee-Weon Jung
+
+2022. 03 - 2024. 08: Soumi Maiti
+
+2021. 08 - 2024. 07: Zhong-Qiu Wang
 
 #### CMU student
 
@@ -738,7 +738,7 @@ Professor Biing-Hwang (Fred) Juang at Georgia Institute of Technology, Atlanta, 
 
 2024. 08 -: Masao Someki
 
-2023. 08 -: 2025. 05: Kwanghee Choi
+2023. 08 - 2025. 05: Kwanghee Choi
 
 2023. 08 -: Jinchuan Tian
 
@@ -752,9 +752,17 @@ Professor Biing-Hwang (Fred) Juang at Georgia Institute of Technology, Atlanta, 
 
 2022. 02 - 2024. 06: Muqiao Yang (co-supervisor)
 
+2022. 01 - 2022. 12: Dorsa Zeinali
+
+2022. 01 - 2022. 08: Debayan Ghosh
+
 2021. 09 - 2025. 05: Yifan Peng
 
 2021. 09 - 2023. 08: Dan Berrebbi
+
+2021. 09 - 2022. 12: Karthik Ganesan (MIIS directed study)
+
+2021. 09 - 2022. 08: Sujay Suresh Kumar (MIIS directed study)
 
 2021. 08 - 2023. 05: Xinjian Li
 
@@ -764,27 +772,19 @@ Professor Biing-Hwang (Fred) Juang at Georgia Institute of Technology, Atlanta, 
 
 2021. 01 - 2024. 06: Xuankai Chang
 
-2020. 09 - 2026. 05: Brian Yan
-
-2022. 01 - 2022. 12: Dorsa Zeinali
-
-2021. 09 - 2022. 12: Karthik Ganesan (MIIS directed study)
-
-2022. 01 - 2022. 08: Debayan Ghosh
-
-2021. 09 - 2022. 08: Sujay Suresh Kumar (MIIS directed study)
-
 2021. 01 - 2022. 08: Peter Wu (co-supervisor)
 
 2021. 01 - 2022. 08: Chaitanya Narisetty
+
+2020. 09 - 2026. 05: Brian Yan
 
 2020. 09 - 2022. 08: Siddharth Dalmia (co-supervisor)
 
 #### Visitor
 
-2026. 06 - 2026. 08: Chin-Jou Li (visiting scholar)
-
 2026. 10 - 2027. 03: Kazuki Yano (Tohoku University)
+
+2026. 06 - 2026. 08: Chin-Jou Li (visiting scholar)
 
 2026. 05 - 2027. 05: Kuang-Da Wang (National Yang Ming Chiao Tung University)
 
@@ -806,11 +806,11 @@ Professor Biing-Hwang (Fred) Juang at Georgia Institute of Technology, Atlanta, 
 
 2025. 01 - 2025. 04: Pu Wang (KU Leuven)
 
+2024. 11 - 2024. 12: Junyi Peng (Brno University of Technology)
+
 2024. 10 - 2024. 12: Carlos Carvalho (Instituto Superior Técnico (IST))
 
 2024. 10 - 2025. 01: Holger Severin Bovbjerg (Aalborg University)
-
-2024. 11 - 2024. 12: Junyi Peng (Brno University of Technology)
 
 2024. 08 - 2024. 12: Kalvin Chang (CMU)
 
@@ -834,7 +834,7 @@ Professor Biing-Hwang (Fred) Juang at Georgia Institute of Technology, Atlanta, 
 
 2022. 04 - 2022. 09: Samuele Cornell (Universita Politecnica delle Marche)
 
-2022. 03 - 2022. 06: YoshikiMasuyama (Tokyo Metropolitan University)
+2022. 03 - 2022. 06: Yoshiki Masuyama (Tokyo Metropolitan University)
 
 2022. 03 - 2022. 06: Yosuke Higuchi (Waseda University)
 
@@ -862,7 +862,7 @@ Professor Biing-Hwang (Fred) Juang at Georgia Institute of Technology, Atlanta, 
 
 2017. 09 - 2018. 12: Szu-Jui Chen
 
-2017. 09 - 2022. 05:: Aswin Shanmugam Subramanian
+2017. 09 - 2022. 05: Aswin Shanmugam Subramanian
 
 #### Visitor
 
@@ -886,7 +886,7 @@ Professor Biing-Hwang (Fred) Juang at Georgia Institute of Technology, Atlanta, 
 
 ### At MERL
 
-2016. 11 - 2016. 01: Tsubasa Ochiai (Doshisha University -> NTT Labs)
+2016. 11 - 2017. 01: Tsubasa Ochiai (Doshisha University -> NTT Labs)
 
 2016. 08 - 2016. 11: Tomoki Hayashi (Nagoya University)
 
@@ -920,7 +920,7 @@ Professor Biing-Hwang (Fred) Juang at Georgia Institute of Technology, Atlanta, 
 
 2009. 08: Denis Babani (NAIST -> OwnerIQ, Inc.)
 
-2009. 08 - 2009. 09, 2010. 08 - 2010. 09: Naohiro Tawara (Waseda University -> NTT Labs )
+2009. 08 - 2009. 09, 2010. 08 - 2010. 09: Naohiro Tawara (Waseda University -> NTT Labs)
 
 2008. 10 - 2008. 12: Yotaro Kubo (Waseda University -> NTT Labs -> Amazon -> Google)
 
@@ -936,4 +936,5 @@ Professor Biing-Hwang (Fred) Juang at Georgia Institute of Technology, Atlanta, 
 
 2003. 08: Toshiaki Kubo (Waseda University -> Mitsubishi Electric)
 
-2003. 04 - 2004. 03, 2008.10: Atsushi Sako (Ryukoku University -> Kobe University -> Nintendo)
+2003. 04 - 2004. 03, 2008. 10: Atsushi Sako (Ryukoku University -> Kobe University -> Nintendo)
+
